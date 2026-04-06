@@ -9,6 +9,5 @@ dados$faixa_etaria = ifelse(dados$idade < 30, "Jovem", ifelse(dados$idade < 60, 
 dados$faixa_etaria = factor(dados$faixa_etaria)
 
 #PREENCHER NA BRANCH analise-graficos)
-
 #PREENCHER NA BRANCH analise-medidas)
 
